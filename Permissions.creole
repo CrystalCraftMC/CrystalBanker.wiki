@@ -1,0 +1,8 @@
+=== CrystalBanker Permissions ===
+|=Permission|=Description|
+|crystalbanker.player.*|Gives all commands except /cb reload|
+|crystalbanker.deposit|Store levels into bottles.|
+|crystalbanker.withdraw|Turn bottles into levels.|
+|crystalbanker.zero|Convert all bottles in inventory to XP.|
+|crystalbanker.reload|Reload configuration file.|
+**Note: **Renaming deposit, and withdraw in next update
